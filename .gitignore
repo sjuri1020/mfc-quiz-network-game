@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+ipch/
+Debug/
+Release/
+x64/
+
+# Build Files
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.exe
+*.dll
+
+# User Settings
+*.user
+*.suo
+
+# Visual Studio Database
+*.VC.db
+*.VC.opendb
+
+# MFC / Resource Cache
+*.aps
+
+# Temporary Files
+*.tmp
+*.cache
+
+# Windows
+Thumbs.db
+Desktop.ini
